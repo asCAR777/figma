@@ -11,11 +11,11 @@ body {
 }
 
 .team-section {
-  min-height: 100vh; /* Takes full screen height */
+  min-height: 100vh;
   padding: 60px 20px;
   display: flex;
   justify-content: center;
-  align-items: center; /* Centers everything vertically in the middle */
+  align-items: center;
 }
 
 .container {
@@ -25,12 +25,11 @@ body {
 
 .section-title {
   font-size: 34px;
-  font-weight: 800; /* Extra bold heading */
+  font-weight: 800;
   color: #2c3545;
   margin-bottom: 36px;
 }
 
-/* Desktop: 4 columns */
 .team-grid {
   display: grid;
   grid-template-columns: repeat(4, 282px);
@@ -54,24 +53,18 @@ body {
 
 .member-name {
   font-size: 17px;
-  font-weight: 700; /* Bold name */
+  font-weight: 700;
   color: #2c3545;
   margin-bottom: 4px;
   transition: color 0.2s ease;
 }
 
-.member-name.active,
-.team-card:hover .member-name {
-  color: #2b90d9;
-}
-
 .member-role {
   font-size: 14px;
-  font-weight: 500; /* Medium weight role */
+  font-weight: 500;
   color: #64748b;
 }
 
-/* Tablet / Smaller Desktop */
 @media (max-width: 1240px) {
   .team-grid {
     grid-template-columns: repeat(4, 1fr);
@@ -83,7 +76,6 @@ body {
   }
 }
 
-/* Phone / Tablet: 2 columns */
 @media (max-width: 768px) {
   .team-section {
     padding: 50px 16px;
@@ -104,7 +96,6 @@ body {
   }
 }
 
-/* Very small screens: 1 column */
 @media (max-width: 420px) {
   .team-grid {
     grid-template-columns: 1fr;
